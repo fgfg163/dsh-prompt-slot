@@ -180,4 +180,4 @@ The integration test runs a real `@deepseek-ai/cordis` through `ctx.plugin()` + 
 
 ## License
 
-MIT
+Apache-2.0

@@ -40,7 +40,7 @@
     "kv-cache",
     "prepend-context"
   ],
-  "license": "MIT",
+  "license": "Apache-2.0",
   "author": "fgfg163",
   "homepage": "https://github.com/fgfg163/dsh-prompt-slot#readme",
   "bugs": {
