@@ -5,6 +5,29 @@ All notable changes to `@fgfg163/dsh-prompt-slot` are recorded here.
 
 ---
 
+# 0.3.2
+
+## English
+
+**Changed**
+
+- **Relicensed from MIT to Apache-2.0.** Apache-2.0 adds an explicit patent
+  grant, a trademark clause, and a requirement to mark modified files. Nothing
+  in the plugin's behaviour changes; only the license does. Copies already
+  obtained under MIT keep their MIT rights — a relicense cannot revoke what was
+  granted, it only applies from 0.3.2 onward.
+
+## 中文
+
+**变更**
+
+- **协议从 MIT 换成 Apache-2.0。** Apache-2.0 多了明确的专利授权、商标条款，
+  以及「改动过的文件要标注」这一条。插件行为一字未变，变的只有协议。已经按
+  MIT 拿到的旧版本仍然可以用 MIT 用下去 —— 换协议收不回已经给出的许可，只对
+  0.3.2 及之后生效。
+
+---
+
 # 0.3.1
 
 ## English

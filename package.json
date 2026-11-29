@@ -1,6 +1,6 @@
 {
   "name": "@fgfg163/dsh-prompt-slot",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "A shared per-turn injection slot for DeepSeek Harness: plugins register dynamic context that reaches the model without invalidating the provider prefix cache. Two placements (registerBefore / registerAfter) and two channels (appended to the turn and logged, or woven into the outbound request only and unlogged).",
   "type": "module",
   "main": "./lib/index.js",
